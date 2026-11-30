@@ -27,7 +27,7 @@ P2_KEYS = ["Up", "Down", "Left", "Right"]
 
 # 공통
 PLAYER_SIZE = 50
-PLAYER_SPEED = 12
+PLAYER_SPEED = 15
 
 # 코인
 COIN_COLOR = "#facc15"
