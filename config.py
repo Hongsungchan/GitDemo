@@ -9,7 +9,7 @@ TITLE = "Git 데모 게임"
 BG_COLOR = "#1e2230"
 
 # 플레이어 수 (1 또는 2)
-PLAYER_NUM = 1
+PLAYER_NUM = 2
 
 # 1P
 PLAYER_NAME = "Player"
@@ -32,3 +32,6 @@ PLAYER_SPEED = 12
 # 코인
 COIN_COLOR = "#facc15"
 COIN_COUNT = 5
+
+
+
